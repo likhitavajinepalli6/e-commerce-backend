@@ -125,6 +125,4 @@ The API endpoints were tested using **ReqBin**. Testing covered product creation
 
 Fake Store API: https://fakestoreapi.com/products
 
-## Author
 
-Developed as a Spring Boot E-Commerce Backend project.
